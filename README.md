@@ -1,6 +1,8 @@
-# GlSuite
+# GlTools
 
-
+```
+git submodule update --init --recursive
+```
 
 ## Getting started
 

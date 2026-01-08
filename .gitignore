@@ -1,0 +1,7 @@
+.gitlab.*id
+.gitlab*.json
+.gitlab*.token
+*.bak
+vendor
+.env
+*.csv

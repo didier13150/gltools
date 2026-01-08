@@ -1,0 +1,12 @@
+[submodule "glcli"]
+	path = glcli
+	url = https://github.com/didier13150/glcli.git
+[submodule "glpipeline"]
+	path = glpipeline
+	url = https://github.com/didier13150/glpipeline.git
+[submodule "glimport"]
+	path = glimport
+	url = https://github.com/didier13150/glimport.git
+[submodule "glduplicate"]
+	path = glduplicate
+	url = https://github.com/didier13150/glduplicate.git
